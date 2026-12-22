@@ -20,7 +20,7 @@ I’d keep those measurements in separate fields and label them clearly in both 
 
 ## Tools I use
 
-`TypeScript` · `React` · `PostgreSQL` · `Supabase` · `Shopify GraphQL` · `Inngest` · `Gemini` · `OpenAI`
+`TypeScript` · `React` · `PostgreSQL` · `Supabase` · `Shopify GraphQL` · `Inngest` · `Render` · `Gemini` · `OpenAI`
 
 ## Writing
 
